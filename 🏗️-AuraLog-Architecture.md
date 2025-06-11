@@ -1,23 +1,23 @@
 AuraLog is designed as a modular, API-first web application that follows clean separation of concerns. It uses a layered architecture for flexibility, maintainability, and scalability.
 ***
 
-🧱 Layered Structure
-# 1. API Layer (`Controllers/`)
+# 🧱 Layered Structure
+###  1. API Layer (`Controllers/`)
 * Responsibility: Handle HTTP requests/responses
 * Contents: Routes, request validation, auth decorators
 * Example: `MoodController`, `AuthController`
 
-# 2. Service Layer (`Services/`)
+### 2. Service Layer (`Services/`)
 * Responsibility: Business logic
 * Contents: Mood calculations, user auth, summaries
 * Example: `MoodService`, `AuthService`
 
-# 3. Data Access Layer (`Repositories`/)
+### 3. Data Access Layer (`Repositories`/)
 * Responsibility: Communicate with SQLite using Dapper
 * Contents: SQL queries, connection handling
 * Example: `MoodRepository`, `UserRepository`
 
-# 4. Domain Layer (`Models`/)
+### 4. Domain Layer (`Models`/)
 * Responsibility: Core data structures and contracts
 * Contents: DTOs, database models, request/response types
 * Example: `MoodEntry`, `User`, `DashboardSummaryDTO`
@@ -25,7 +25,7 @@ AuraLog is designed as a modular, API-first web application that follows clean s
 # 🗃️ Database Design
 ## SQLite + Dapper
 Dapper is used for performance and SQL-first control, avoiding heavy ORM overhead.
-# Tables:
+### Tables:
 * `Users`
   * `Id (PK)`, `Email`, `PasswordHash`, `CreatedAt`
 * `MoodEntries`
