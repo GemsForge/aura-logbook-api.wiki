@@ -35,13 +35,54 @@ Dapper is used for performance and SQL-first control, avoiding heavy ORM overhea
 # 🔐 Authentication
 AuraLog uses JWT (JSON Web Token) for stateless, secure authentication.
 
-## **Flow:**
+# **Flow:**
 1. User registers or logs in
 2. Server generates a JWT token
 3. Token is stored on client (e.g., in localStorage)
 4. All protected endpoints require Authorization: Bearer <token>
 Middleware checks token validity and user identity for secure access.
+***
+# 📡 RESTful API Structure
 
+| Method   | Route                  | Description                         |
+|----------|------------------------|-------------------------------------|
+| `POST`   | `/auth/register`       | Register a new user                 |
+| `POST`   | `/auth/login`          | Authenticate and return JWT token   |
+| `GET`    | `/moods`               | Retrieve moods by date range        |
+| `POST`   | `/moods`               | Create a new mood entry             |
+| `PUT`    | `/moods/{id}`          | Update an existing mood entry       |
+| `DELETE` | `/moods/{id}`          | Delete a mood entry                 |
+| `GET`    | `/dashboard/summary`   | Return mood summary for the user    |
+
+---
+
+# 🛡️ Security Practices
+
+- Passwords are **hashed** securely (e.g., using BCrypt).
+- JWT tokens include expiration and are validated per request.
+- Each user can only access their own data via UserId-based authorization.
+
+---
+
+# 📈 Future Enhancements
+
+| Feature                    | Layer(s) Affected        |
+|---------------------------|--------------------------|
+| Mood trend visualization  | `Service`, `Dashboard`   |
+| CSV Export of mood data   | `Controller`, `Repo`     |
+| PWA support               | Frontend (external)      |
+| Streak tracking/reminders | `Service` layer          |
+| Tags or emoji mood types  | `Model`, `API` upgrade   |
+
+---
+
+# 🔄 Dependency Flow
+
+```
+Controllers → Services → Repositories → Database
+                        ↓
+                    Models
+```
 
 
 
