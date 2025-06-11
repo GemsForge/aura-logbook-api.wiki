@@ -39,7 +39,8 @@ AuraLog uses JWT (JSON Web Token) for stateless, secure authentication.
 1. User registers or logs in
 2. Server generates a JWT token
 3. Token is stored on client (e.g., in localStorage)
-4. All protected endpoints require Authorization: Bearer <token>
+4. All protected endpoints require` Authorization: Bearer <token>`
+
 Middleware checks token validity and user identity for secure access.
 ***
 # 📡 RESTful API Structure
