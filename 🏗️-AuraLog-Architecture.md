@@ -35,7 +35,7 @@ Dapper is used for performance and SQL-first control, avoiding heavy ORM overhea
 # 🔐 Authentication
 AuraLog uses JWT (JSON Web Token) for stateless, secure authentication.
 
-# **Flow:**
+## **Flow:**
 1. User registers or logs in
 2. Server generates a JWT token
 3. Token is stored on client (e.g., in localStorage)
