@@ -27,8 +27,12 @@ By bridging spirituality with intuitive tech, AuraLog empowers you to transform 
 
 1. **Setup**: Follow the \[Setup Guide] to get AuraLog running locally.
 2. **Track Moods**: Use the API or UI to log moods with chakra-synonym labels.
-3. **Reflect & Grow**: Leverage mood entries to inform your journal, rituals, or visualization practices.
-4. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
+3. **Enrich with Weather**: Integrate Weatherbit.io to automatically fetch daily weather data—pair your mood entry with conditions like temperature, precipitation, and sky description.
+4. **Reflect & Grow**: Leverage mood entries (and weather context) to inform your journal, rituals, or visualization practices.
+5. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
+6. **Track Moods**: Use the API or UI to log moods with chakra-synonym labels.
+7. **Reflect & Grow**: Leverage mood entries to inform your journal, rituals, or visualization practices.
+8. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
 
 ---
 
