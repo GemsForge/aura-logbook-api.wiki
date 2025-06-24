@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🔮 AuraLog — Chakra-Synonym Mood Types</h1>
 <p>This wiki page documents the chakra-inspired mood types now used across the AuraLogbook frontend and backend. By replacing generic emotion names with chakra-synonym labels, each mood becomes more intuitive—hinting at energetic imbalances and guiding reflection.</p>
 <hr>
 <h2>Table of Contents</h2>
