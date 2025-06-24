@@ -1,0 +1,53 @@
+Welcome to **AuraLogbook**, where data meets spirit! This isn’t just a mood journal—it’s a soul-centered compass that weaves aura colors, chakra energy, and emotional insight into every entry.
+
+---
+
+## ✨ Our Mission
+
+At AuraLog, we believe moods are more than labels—they’re energetic whispers pointing toward balance or growth. Our mission is to help users:
+
+* **Tune into Aura Colors:** Visualize the subtle hues of your emotional state.
+* **Align Chakras:** Link each mood to its root chakra, offering context for reflection and practices.
+* **Journal with Intention:** Pair entries with prompts that cultivate self-awareness, from grounding practices to creative ignitions.
+
+By bridging spirituality with intuitive tech, AuraLog empowers you to transform data into daily rituals of well-being.
+
+---
+
+## 📖 Wiki Pages
+
+* **\[Setup Guide]** — Clone, install, and run AuraLog in minutes.
+* **\[AuraLog — Mood Tracking API]** — Dive into endpoints, data shapes, and authentication.
+* **\[AuraLog Architecture]** — Explore our layered structure, from controllers to repositories.
+* **\[AuraLog — Chakra-Synonym Mood Types]** — Understand the new chakra-inspired mood taxonomy and its aura meanings.
+
+---
+
+## 🚀 Getting Started
+
+1. **Setup**: Follow the \[Setup Guide] to get AuraLog running locally.
+2. **Track Moods**: Use the API or UI to log moods with chakra-synonym labels.
+3. **Reflect & Grow**: Leverage mood entries to inform your journal, rituals, or visualization practices.
+4. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
+
+---
+
+## 🎯 Goals & Guidelines
+
+* **Holistic Clarity:** Blend clear documentation with spiritual context—code snippets + chakra insights.
+* **Consistent Styling:** Maintain `AuraLog — …` titles and GitHub Markdown conventions.
+* **Open Collaboration:** Contributions welcome! See our Contributing section to get involved.
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repo and branch off.
+2. Update docs in `/docs` or the Wiki.
+3. Open a PR with your enhancements.
+
+*For doc issues or feature proposals, please open an issue.*
+
+---
+
+*Last updated: June 23, 2025*
