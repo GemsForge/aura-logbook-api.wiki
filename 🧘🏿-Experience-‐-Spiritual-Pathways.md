@@ -1,9 +1,12 @@
+# Pathways
+Aura Logbook lets you tailor your experience by choosing a pathway that matches your style: Mindful Living, Energy (Astrology & Chakras), or Christian Faith. All pathways include the same core mood logging and dashboard features, but each offers unique ways to reflect and grow.
+
 ## Unique and Shared Features
 
 | Pathway                | Unique Features                                                                                                 | Shared Features (All Users)           |
 |------------------------|----------------------------------------------------------------------------------------------------------------|---------------------------------------|
 | **Mindful Living**  
-<sub>Calm, clarity, and self-awareness. No spiritual content—just mindful tips and journaling.</sub> | Mindful journaling, meditation tips, science-based stats, cognitive prompts | Mood logging, dashboard, weekly stats |
+<sub>Calm, clarity, and self-awareness. No spiritual content—just mindful tips and journaling.</sub> | Mindful journaling, meditation tips, science-based stats, cognitive prompts | Mood logging, dashboard, weekly stats, aura color selection |
 | **Energy (Astrology & Chakras)**  
 <sub>Explore moods and growth through star signs, chakras, and your own energy.</sub> | Zodiac overlays, birth chart widget, chakra wheel, energy color insights, spiritual affirmations | (Same as above)                       |
 | **Christian Faith**  
