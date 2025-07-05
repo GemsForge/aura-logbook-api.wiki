@@ -1,12 +1,11 @@
 ## Unique and Shared Features
 
-| Pathway      | Unique Features | Shared Features |
-|--------------|----------------|----------------|
-| **Secular**  | Mood trends, science-based stats, no spiritual prompts, CBT-inspired check-ins | Mood tracking, journaling, charts, dashboard |
-| **Mindfulness** | Meditation timer, mindful reflection prompts, breathing exercise integration | Mood logging, mood-to-color mapping, streaks |
-| **Astrology** | Zodiac overlays, retrograde warnings, daily star sign affirmations, birth chart widget | Journaling, mood entries, aura summary |
-| **Chakra** | Chakra wheel visual, chakra-specific reflection prompts, energy balance chart | Mood logging, energy color system |
-| **Christian** | Bible verse of the day, scripture-linked journal prompts, prayer/affirmation reminders | Mood logging, journaling, gratitude |
+| Pathway                      | Unique Features                                                                                              | Shared Features (All Users)           |
+|------------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| Mindfulness (Secular)        | Mindful journaling, meditation tips, science-based stats, cognitive prompts                                 | Mood logging, dashboard, weekly stats |
+| Spiritual (Astrology/Chakra) | Zodiac overlays, birth chart widget, chakra wheel, energy color insights, spiritual affirmations             | (Same as above)                       |
+| Faith-based (Christian)      | Bible verse of the day, scripture-linked prompts, prayer and gratitude journaling, affirmation reminders      | (Same as above)                       |
+
 
 ### Shared Features
 Regardless of their pathway(s), all users get: 
