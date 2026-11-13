@@ -8,8 +8,6 @@ The project combines practical journaling with optional color, mindfulness, chak
 
 This public Wiki explains the product's purpose, the experience it is building, the meaning of its main concepts, and the current project status. It contains public-facing summaries only. It does not publish personal journal data or the private working documents and implementation details behind the project.
 
-The [`public/` folder](public/README) is the organized source area for curated materials approved for public sharing. The top-level Wiki pages remain the reader-facing guide.
-
 | Page | What it explains |
 | --- | --- |
 | [About Aura Logbook](About-Aura-Logbook) | The product, intended audience, principles, and boundaries. |
