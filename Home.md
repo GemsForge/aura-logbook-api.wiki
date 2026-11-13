@@ -1,57 +1,39 @@
-Welcome to **AuraLogbook**, where data meets spirit! This isn’t just a mood journal—it’s a soul-centered compass that weaves aura colors, chakra energy, and emotional insight into every entry.
+# Aura Logbook
 
----
+**Aura Logbook is a personal mood journal for recording an experience, putting it into your own words, and looking back over time.** Its central promise is simple: your record belongs to you, and the app should help you reflect without deciding what your feelings mean.
 
-## ✨ Our Mission
+The project combines practical journaling with optional color, mindfulness, chakra, and faith or spiritual perspectives. Those perspectives are invitations, not requirements. Aura Logbook is not a medical, psychological, or spiritual authority and does not diagnose or treat.
 
-At AuraLog, we believe moods are more than labels—they’re energetic whispers pointing toward balance or growth. Our mission is to help users:
+## What readers will find here
 
-* **Tune into Aura Colors:** Visualize the subtle hues of your emotional state.
-* **Align Chakras:** Link each mood to its root chakra, offering context for reflection and practices.
-* **Journal with Intention:** Pair entries with prompts that cultivate self-awareness, from grounding practices to creative ignitions.
+This public Wiki explains the product's purpose, the experience it is building, the meaning of its main concepts, and the current project status. It contains public-facing summaries only. It does not publish personal journal data or the private working documents and implementation details behind the project.
 
-By bridging spirituality with intuitive tech, AuraLog empowers you to transform data into daily rituals of well-being.
+| Page | What it explains |
+| --- | --- |
+| [About Aura Logbook](About-Aura-Logbook) | The product, intended audience, principles, and boundaries. |
+| [What you can do](What-You-Can-Do) | Capabilities verified in the current web experience and clear limitations. |
+| [A journal journey](Journal-Journey) | How a person moves from check-in to reviewing their own history. |
+| [Product concepts](Product-Concepts) | What mood, reflection, color, and optional perspectives mean in this project. |
+| [Privacy and personal reflection](Privacy-and-Reflection) | How public examples and sensitive journal content should be handled. |
+| [Project status](Project-Status) | Released, in-progress, and future-facing work, kept distinct. |
 
----
+## A quick view
 
-## 📖 Wiki Pages
+```mermaid
+flowchart LR
+    A[Check in with yourself] --> B[Record a mood]
+    B --> C[Add your own note, if useful]
+    C --> D[Return to your journal]
+    D --> E[Review entries and summaries]
+    E --> F{Does something feel meaningful to you?}
+    F -->|Yes| G[Reflect in your own way]
+    F -->|Not now| H[Leave it there]
+```
 
-* **\[Setup Guide]** — Clone, install, and run AuraLog in minutes.
-* **\[AuraLog — Mood Tracking API]** — Dive into endpoints, data shapes, and authentication.
-* **\[AuraLog Architecture]** — Explore our layered structure, from controllers to repositories.
-* **\[AuraLog — Chakra-Synonym Mood Types]** — Understand the new chakra-inspired mood taxonomy and its aura meanings.
+This is a product-level view. It avoids internal system design and does not imply that every proposed enhancement is already available.
 
----
+## Project snapshot
 
-## 🚀 Getting Started
+Aura Logbook is an active, independently developed passion project. The current web experience supports accounts, mood journaling, entry history and editing, and dashboard summaries. Optional context and pathway experiences are continuing to evolve. The [Project status](Project-Status) page separates what is currently present from work in progress and future ideas.
 
-1. **Setup**: Follow the \[Setup Guide] to get AuraLog running locally.
-2. **Track Moods**: Use the API or UI to log moods with chakra-synonym labels.
-3. **Enrich with Weather**: Integrate Weatherbit.io to automatically fetch daily weather data—pair your mood entry with conditions like temperature, precipitation, and sky description.
-4. **Reflect & Grow**: Leverage mood entries (and weather context) to inform your journal, rituals, or visualization practices.
-5. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
-6. **Track Moods**: Use the API or UI to log moods with chakra-synonym labels.
-7. **Reflect & Grow**: Leverage mood entries to inform your journal, rituals, or visualization practices.
-8. **Build & Contribute**: Enhance the app, extend mood types, or refine chakra mappings.
-
----
-
-## 🎯 Goals & Guidelines
-
-* **Holistic Clarity:** Blend clear documentation with spiritual context—code snippets + chakra insights.
-* **Consistent Styling:** Maintain `AuraLog — …` titles and GitHub Markdown conventions.
-* **Open Collaboration:** Contributions welcome! See our Contributing section to get involved.
-
----
-
-## 🤝 Contributing
-
-1. Fork the repo and branch off.
-2. Update docs in `/docs` or the Wiki.
-3. Open a PR with your enhancements.
-
-*For doc issues or feature proposals, please open an issue.*
-
----
-
-*Last updated: June 23, 2025*
+> **Public-record rule:** Every statement about a current capability should be checked against a released, user-visible experience before publication. Planned ideas must be labeled as plans. Only summaries approved for public sharing belong in this Wiki.
