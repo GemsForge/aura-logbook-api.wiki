@@ -8,3 +8,4 @@
 - [Privacy](Privacy-and-Reflection)
 - [Project status](Project-Status)
 - [Getting started](Getting-Started)
+- [Public document set](public/README)
