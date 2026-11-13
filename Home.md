@@ -1,5 +1,7 @@
-![Aura Logbook logo](images/aura-logbook-approved.png) # Aura Logbook
+![Aura Logbook logo](images/aura-logbook-approved.png)
+# Aura Logbook
 
+***
 
 **Aura Logbook is a personal mood journal for recording an experience, putting it into your own words, and looking back over time.** Its central promise is simple: your record belongs to you, and the app should help you reflect without deciding what your feelings mean.
 
