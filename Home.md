@@ -1,5 +1,7 @@
 # Aura Logbook
 
+![Aura Logbook logo](images/aura-logbook-approved.png)
+
 **Aura Logbook is a personal mood journal for recording an experience, putting it into your own words, and looking back over time.** Its central promise is simple: your record belongs to you, and the app should help you reflect without deciding what your feelings mean.
 
 The project combines practical journaling with optional color, mindfulness, chakra, and faith or spiritual perspectives. Those perspectives are invitations, not requirements. Aura Logbook is not a medical, psychological, or spiritual authority and does not diagnose or treat.
@@ -13,6 +15,7 @@ This public Wiki explains the product's purpose, the experience it is building, 
 | [About Aura Logbook](About-Aura-Logbook) | The product, intended audience, principles, and boundaries. |
 | [What you can do](What-You-Can-Do) | Capabilities verified in the current web experience and clear limitations. |
 | [A journal journey](Journal-Journey) | How a person moves from check-in to reviewing their own history. |
+| [Screenshots and product tour](Screenshots-and-Product-Tour) | A visual overview of the experience across phone and desktop. |
 | [Product concepts](Product-Concepts) | What mood, reflection, color, and optional perspectives mean in this project. |
 | [Privacy and personal reflection](Privacy-and-Reflection) | How public examples and sensitive journal content should be handled. |
 | [Project status](Project-Status) | Released, in-progress, and future-facing work, kept distinct. |
